@@ -1,0 +1,45 @@
+/* Colors: */
+
+:root{
+    --transparent: rgba(255, 255, 255, 0.2);
+    --title: rgb(165, 148, 228);
+    --button: rgb(41, 27, 0);
+}
+/* My document */
+
+.center{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.padding{
+    padding-top: 400px;
+}
+
+.container{
+    transform: scale(4);
+    background-color: var(--transparent);
+    border: 3px solid black;
+}
+
+th{
+    padding: 10px;
+    background-color: var(--title);
+    border: 3px solid black;
+}
+
+.number{
+    padding-top: 10px;
+}
+
+body{
+    background: linear-gradient(90deg, rgb(155, 155, 236), rgb(250, 101, 101));
+    font-family: sans-serif;
+}
+
+button{
+    background-color: var(--title);
+    color:var(--button);
+}
